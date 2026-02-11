@@ -1,0 +1,17 @@
+Proje Başlığı: Akıllı Minikler - Flutter Educational Game
+
+Proje Tanımı: Bu proje, Flutter kullanılarak geliştirilmiş, çocuklar için tasarlanmış kapsamlı bir eğitim uygulamasıdır. İçerisinde hafıza (memory) ve yapboz (puzzle) oyun modlarını barındırır. Google AdMob entegrasyonu ile çocuklara uygun reklam yönetimi sağlanmış, SharedPreferences ile yerel skor takibi yapılmış ve Text-to-Speech (TTS) ile seslendirme desteği eklenmiştir.
+
+Teknik Özellikler:
+
+State Management: StatefulWidget & SetState.
+
+Veri Saklama: SharedPreferences (En yüksek skor ve en kısa süre kaydı).
+
+Seslendirme: flutter_tts ile dinamik nesne açıklamaları.
+
+Ses Efektleri: audioplayers ile oyun içi geri bildirimler.
+
+Reklam: google_mobile_ads (Banner ve Rewarded Interstitial).
+
+Animasyonlar: TweenAnimationBuilder ve 3D Kart Flip animasyonları.
