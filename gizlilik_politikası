@@ -1,17 +1,99 @@
-Proje Başlığı: Akıllı Minikler - Flutter Educational Game
+Gizlilik Politikası
 
-Proje Tanımı: Bu proje, Flutter kullanılarak geliştirilmiş, çocuklar için tasarlanmış kapsamlı bir eğitim uygulamasıdır. İçerisinde hafıza (memory) ve yapboz (puzzle) oyun modlarını barındırır. Google AdMob entegrasyonu ile çocuklara uygun reklam yönetimi sağlanmış, SharedPreferences ile yerel skor takibi yapılmış ve Text-to-Speech (TTS) ile seslendirme desteği eklenmiştir.
+Son güncelleme: 2026
 
-Teknik Özellikler:
+Bu Gizlilik Politikası, Akıllı Minikler mobil uygulamasını kullanan kullanıcıların gizliliğini korumayı amaçlamaktadır. Uygulamayı kullanarak bu politikada belirtilen uygulamaları kabul etmiş sayılırsınız.
 
-State Management: StatefulWidget & SetState.
+Akıllı Minikler, çocukların bilişsel gelişimini desteklemek amacıyla geliştirilmiş bir eğitim uygulamasıdır ve kullanıcı gizliliğine büyük önem verir.
 
-Veri Saklama: SharedPreferences (En yüksek skor ve en kısa süre kaydı).
+Toplanan Bilgiler
 
-Seslendirme: flutter_tts ile dinamik nesne açıklamaları.
+Akıllı Minikler uygulaması kullanıcılarından kişisel bilgi toplamaz.
 
-Ses Efektleri: audioplayers ile oyun içi geri bildirimler.
+Uygulama aşağıdaki bilgileri toplamaz:
 
-Reklam: google_mobile_ads (Banner ve Rewarded Interstitial).
+Ad ve soyad
 
-Animasyonlar: TweenAnimationBuilder ve 3D Kart Flip animasyonları.
+Telefon numarası
+
+E-posta adresi
+
+Konum bilgisi
+
+Kamera görüntüsü
+
+Mikrofon kayıtları
+
+Kişisel fotoğraflar
+
+Rehber bilgileri
+
+Bu uygulama kullanıcıyı doğrudan tanımlayabilecek hiçbir veri toplamaz.
+
+Yerel Veri Saklama
+
+Uygulama, oyun deneyimini geliştirmek amacıyla bazı verileri cihaz içerisinde yerel olarak saklayabilir.
+
+Örnek veriler:
+
+En yüksek skor
+
+En kısa oyun süresi
+
+Oyun ilerleme bilgileri
+
+Bu veriler yalnızca kullanıcının cihazında saklanır ve harici sunuculara gönderilmez.
+
+Reklamlar
+
+Uygulama içerisinde reklam gösterimi için Google Mobile Ads SDK kullanılmaktadır.
+
+Bu reklam hizmeti:
+
+Kullanıcılara kişiselleştirilmemiş reklamlar gösterebilir
+
+Çocuklara uygun reklam politikalarına göre çalışır
+
+Reklam sağlayıcı hakkında daha fazla bilgi için:
+
+https://policies.google.com/privacy
+
+Çocukların Gizliliği
+
+Bu uygulama özellikle 13 yaş altındaki çocuklar için tasarlanmıştır ve Children's Online Privacy Protection Act kapsamında çocukların gizliliğini korumayı hedefler.
+
+Akıllı Minikler:
+
+Çocuklardan bilerek kişisel veri toplamaz
+
+Kullanıcı bilgilerini üçüncü taraflarla paylaşmaz
+
+Çocukların kimliğini belirleyebilecek veri işlemez
+
+Eğer bir ebeveyn veya veli, çocuğunun yanlışlıkla kişisel bilgi paylaştığını düşünüyorsa geliştirici ile iletişime geçebilir.
+
+Üçüncü Taraf Hizmetleri
+
+Uygulama aşağıdaki üçüncü taraf hizmetleri kullanabilir:
+
+Google Mobile Ads SDK (reklam hizmeti)
+
+Bu hizmetlerin kendi gizlilik politikaları bulunmaktadır.
+
+Güvenlik
+
+Kullanıcı verilerinin güvenliğini sağlamak için makul teknik önlemler alınmaktadır. Ancak internet üzerinden yapılan hiçbir veri aktarımının %100 güvenli olduğu garanti edilemez.
+
+Gizlilik Politikasında Değişiklikler
+
+Bu gizlilik politikası zaman zaman güncellenebilir. Güncellenmiş politika bu sayfada yayınlandığı andan itibaren geçerli olur.
+
+İletişim
+
+Bu gizlilik politikası hakkında sorularınız için geliştirici ile iletişime geçebilirsiniz.
+
+Geliştirici:
+Akıllı Minikler Geliştirici Ekibi
+
+E-posta:
+fatihelsan@gmail.com
